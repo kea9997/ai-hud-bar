@@ -1,0 +1,53 @@
+{
+  "port": 18865,
+  "title": "AI HUD Dashboard",
+  "barTitle": "AI HUD Bar",
+  "hotkeys": {
+    "toggleBar": "Ctrl+Alt+B",
+    "toggleDrawer": "Ctrl+Alt+G"
+  },
+  "endpoints": [
+    {
+      "id": "remote",
+      "label": "Remote",
+      "baseUrl": "https://remote-llm.example.com/v1",
+      "model": "my-model",
+      "enabled": false,
+      "apiKeyEnv": ""
+    },
+    {
+      "id": "local",
+      "label": "Local",
+      "baseUrl": "http://127.0.0.1:11434/v1",
+      "model": "",
+      "enabled": true,
+      "apiKeyEnv": "",
+      "telemetryUrl": ""
+    }
+  ],
+  "routers": [
+    {
+      "id": "failover-router",
+      "label": "Router",
+      "healthUrl": "http://127.0.0.1:18194/health",
+      "enabled": false
+    }
+  ],
+  "subscriptions": {
+    "codexSessions": {
+      "enabled": true,
+      "dir": ""
+    },
+    "antigravityCli": {
+      "enabled": false,
+      "command": "agy"
+    },
+    "customCommands": []
+  },
+  "telemetry": {
+    "gpu": true,
+    "cpuTemp": true,
+    "downloads": true,
+    "downloadsDir": ""
+  }
+}

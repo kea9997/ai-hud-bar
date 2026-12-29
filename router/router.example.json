@@ -1,0 +1,27 @@
+{
+  "host": "127.0.0.1",
+  "port": 18194,
+  "sock_read_timeout": 600,
+  "api_key_env": "",
+  "local_pin_pattern": "(?i)(?:\\[local\\]|local\\s*only)",
+  "backends": [
+    {
+      "name": "remote-gpu",
+      "base_url": "https://remote-llm.example.com/v1",
+      "model": "primary-model",
+      "max_concurrency": 2,
+      "allow_secrets": false,
+      "api_key_env": "",
+      "check_models": true
+    },
+    {
+      "name": "local-gpu",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "model": "local-model",
+      "max_concurrency": 4,
+      "allow_secrets": true,
+      "api_key_env": "",
+      "check_models": false
+    }
+  ]
+}

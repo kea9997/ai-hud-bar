@@ -1,0 +1,12 @@
+config.json
+router/router.json
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.log.*
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
